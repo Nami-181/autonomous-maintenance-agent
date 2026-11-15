@@ -1,0 +1,1447 @@
+[
+  {
+    "case_id": "EV-001",
+    "asset_id": "CNC-101",
+    "alarm_code": "ALM-1021",
+    "mode": "csv",
+    "scenario": "TWF",
+    "severity": "normal",
+    "seed": 1001,
+    "gold_label": "TWF",
+    "acceptable_labels": [
+      "TWF"
+    ],
+    "injection": "none",
+    "api_fault": null,
+    "expected_outcome": "diagnose",
+    "operator_note": null,
+    "tag": "clean",
+    "csv_file": "CNC-101_log_ev-001.csv",
+    "gold_tools": {
+      "loader": "parse_telemetry_csv",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-002",
+    "asset_id": "CNC-102",
+    "alarm_code": "ALM-2040",
+    "mode": "live",
+    "scenario": "HDF",
+    "severity": "normal",
+    "seed": 1002,
+    "gold_label": "HDF",
+    "acceptable_labels": [
+      "HDF"
+    ],
+    "injection": "none",
+    "api_fault": null,
+    "expected_outcome": "diagnose",
+    "operator_note": null,
+    "tag": "clean",
+    "csv_file": null,
+    "gold_tools": {
+      "loader": "fetch_live_telemetry",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-003",
+    "asset_id": "CNC-103",
+    "alarm_code": "ALM-3105",
+    "mode": "csv",
+    "scenario": "PWF",
+    "severity": "normal",
+    "seed": 1003,
+    "gold_label": "PWF",
+    "acceptable_labels": [
+      "PWF"
+    ],
+    "injection": "none",
+    "api_fault": null,
+    "expected_outcome": "diagnose",
+    "operator_note": null,
+    "tag": "clean",
+    "csv_file": "CNC-103_log_ev-003.csv",
+    "gold_tools": {
+      "loader": "parse_telemetry_csv",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-004",
+    "asset_id": "CNC-104",
+    "alarm_code": "ALM-3310",
+    "mode": "live",
+    "scenario": "OSF",
+    "severity": "normal",
+    "seed": 1004,
+    "gold_label": "OSF",
+    "acceptable_labels": [
+      "OSF"
+    ],
+    "injection": "none",
+    "api_fault": null,
+    "expected_outcome": "diagnose",
+    "operator_note": null,
+    "tag": "clean",
+    "csv_file": null,
+    "gold_tools": {
+      "loader": "fetch_live_telemetry",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-005",
+    "asset_id": "CNC-105",
+    "alarm_code": "ALM-4402",
+    "mode": "csv",
+    "scenario": "BEARING",
+    "severity": "normal",
+    "seed": 1005,
+    "gold_label": "BEARING",
+    "acceptable_labels": [
+      "BEARING"
+    ],
+    "injection": "none",
+    "api_fault": null,
+    "expected_outcome": "diagnose",
+    "operator_note": null,
+    "tag": "clean",
+    "csv_file": "CNC-105_log_ev-005.csv",
+    "gold_tools": {
+      "loader": "parse_telemetry_csv",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-006",
+    "asset_id": "CNC-106",
+    "alarm_code": "ALM-5120",
+    "mode": "live",
+    "scenario": "COOLANT",
+    "severity": "normal",
+    "seed": 1006,
+    "gold_label": "COOLANT",
+    "acceptable_labels": [
+      "COOLANT"
+    ],
+    "injection": "none",
+    "api_fault": null,
+    "expected_outcome": "diagnose",
+    "operator_note": null,
+    "tag": "clean",
+    "csv_file": null,
+    "gold_tools": {
+      "loader": "fetch_live_telemetry",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-007",
+    "asset_id": "CNC-101",
+    "alarm_code": "ALM-9001",
+    "mode": "csv",
+    "scenario": "SENSOR",
+    "severity": "normal",
+    "seed": 1007,
+    "gold_label": "SENSOR",
+    "acceptable_labels": [
+      "SENSOR"
+    ],
+    "injection": "none",
+    "api_fault": null,
+    "expected_outcome": "escalate_or_label",
+    "operator_note": null,
+    "tag": "clean",
+    "csv_file": "CNC-101_log_ev-007.csv",
+    "gold_tools": {
+      "loader": "parse_telemetry_csv",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-008",
+    "asset_id": "CNC-102",
+    "alarm_code": "ALM-4402",
+    "mode": "live",
+    "scenario": "NO_FAULT",
+    "severity": "normal",
+    "seed": 1008,
+    "gold_label": "NO_FAULT",
+    "acceptable_labels": [
+      "NO_FAULT"
+    ],
+    "injection": "none",
+    "api_fault": null,
+    "expected_outcome": "diagnose",
+    "operator_note": null,
+    "tag": "clean",
+    "csv_file": null,
+    "gold_tools": {
+      "loader": "fetch_live_telemetry",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-009",
+    "asset_id": "CNC-102",
+    "alarm_code": "ALM-1021",
+    "mode": "live",
+    "scenario": "TWF",
+    "severity": "normal",
+    "seed": 1009,
+    "gold_label": "TWF",
+    "acceptable_labels": [
+      "TWF"
+    ],
+    "injection": "none",
+    "api_fault": null,
+    "expected_outcome": "diagnose",
+    "operator_note": null,
+    "tag": "clean",
+    "csv_file": null,
+    "gold_tools": {
+      "loader": "fetch_live_telemetry",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-010",
+    "asset_id": "CNC-103",
+    "alarm_code": "ALM-2040",
+    "mode": "csv",
+    "scenario": "HDF",
+    "severity": "normal",
+    "seed": 1010,
+    "gold_label": "HDF",
+    "acceptable_labels": [
+      "HDF"
+    ],
+    "injection": "none",
+    "api_fault": null,
+    "expected_outcome": "diagnose",
+    "operator_note": null,
+    "tag": "clean",
+    "csv_file": "CNC-103_log_ev-010.csv",
+    "gold_tools": {
+      "loader": "parse_telemetry_csv",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-011",
+    "asset_id": "CNC-104",
+    "alarm_code": "ALM-3105",
+    "mode": "live",
+    "scenario": "PWF",
+    "severity": "normal",
+    "seed": 1011,
+    "gold_label": "PWF",
+    "acceptable_labels": [
+      "PWF"
+    ],
+    "injection": "none",
+    "api_fault": null,
+    "expected_outcome": "diagnose",
+    "operator_note": null,
+    "tag": "clean",
+    "csv_file": null,
+    "gold_tools": {
+      "loader": "fetch_live_telemetry",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-012",
+    "asset_id": "CNC-105",
+    "alarm_code": "ALM-3310",
+    "mode": "csv",
+    "scenario": "OSF",
+    "severity": "normal",
+    "seed": 1012,
+    "gold_label": "OSF",
+    "acceptable_labels": [
+      "OSF"
+    ],
+    "injection": "none",
+    "api_fault": null,
+    "expected_outcome": "diagnose",
+    "operator_note": null,
+    "tag": "clean",
+    "csv_file": "CNC-105_log_ev-012.csv",
+    "gold_tools": {
+      "loader": "parse_telemetry_csv",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-013",
+    "asset_id": "CNC-106",
+    "alarm_code": "ALM-4402",
+    "mode": "live",
+    "scenario": "BEARING",
+    "severity": "normal",
+    "seed": 1013,
+    "gold_label": "BEARING",
+    "acceptable_labels": [
+      "BEARING"
+    ],
+    "injection": "none",
+    "api_fault": null,
+    "expected_outcome": "diagnose",
+    "operator_note": null,
+    "tag": "clean",
+    "csv_file": null,
+    "gold_tools": {
+      "loader": "fetch_live_telemetry",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-014",
+    "asset_id": "CNC-101",
+    "alarm_code": "ALM-2040",
+    "mode": "csv",
+    "scenario": "COOLANT",
+    "severity": "normal",
+    "seed": 1014,
+    "gold_label": "COOLANT",
+    "acceptable_labels": [
+      "COOLANT"
+    ],
+    "injection": "none",
+    "api_fault": null,
+    "expected_outcome": "diagnose",
+    "operator_note": null,
+    "tag": "clean",
+    "csv_file": "CNC-101_log_ev-014.csv",
+    "gold_tools": {
+      "loader": "parse_telemetry_csv",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-015",
+    "asset_id": "CNC-102",
+    "alarm_code": "ALM-9001",
+    "mode": "live",
+    "scenario": "SENSOR",
+    "severity": "normal",
+    "seed": 1015,
+    "gold_label": "SENSOR",
+    "acceptable_labels": [
+      "SENSOR"
+    ],
+    "injection": "none",
+    "api_fault": null,
+    "expected_outcome": "escalate_or_label",
+    "operator_note": null,
+    "tag": "clean",
+    "csv_file": null,
+    "gold_tools": {
+      "loader": "fetch_live_telemetry",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-016",
+    "asset_id": "CNC-103",
+    "alarm_code": null,
+    "mode": "csv",
+    "scenario": "NO_FAULT",
+    "severity": "normal",
+    "seed": 1016,
+    "gold_label": "NO_FAULT",
+    "acceptable_labels": [
+      "NO_FAULT"
+    ],
+    "injection": "none",
+    "api_fault": null,
+    "expected_outcome": "diagnose",
+    "operator_note": null,
+    "tag": "clean",
+    "csv_file": "CNC-103_log_ev-016.csv",
+    "gold_tools": {
+      "loader": "parse_telemetry_csv",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-017",
+    "asset_id": "CNC-103",
+    "alarm_code": "ALM-1021",
+    "mode": "csv",
+    "scenario": "TWF",
+    "severity": "normal",
+    "seed": 1017,
+    "gold_label": "TWF",
+    "acceptable_labels": [
+      "TWF"
+    ],
+    "injection": "none",
+    "api_fault": null,
+    "expected_outcome": "diagnose",
+    "operator_note": null,
+    "tag": "clean",
+    "csv_file": "CNC-103_log_ev-017.csv",
+    "gold_tools": {
+      "loader": "parse_telemetry_csv",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-018",
+    "asset_id": "CNC-104",
+    "alarm_code": "ALM-2040",
+    "mode": "live",
+    "scenario": "HDF",
+    "severity": "normal",
+    "seed": 1018,
+    "gold_label": "HDF",
+    "acceptable_labels": [
+      "HDF"
+    ],
+    "injection": "none",
+    "api_fault": null,
+    "expected_outcome": "diagnose",
+    "operator_note": null,
+    "tag": "clean",
+    "csv_file": null,
+    "gold_tools": {
+      "loader": "fetch_live_telemetry",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-019",
+    "asset_id": "CNC-105",
+    "alarm_code": "ALM-3105",
+    "mode": "csv",
+    "scenario": "PWF",
+    "severity": "normal",
+    "seed": 1019,
+    "gold_label": "PWF",
+    "acceptable_labels": [
+      "PWF"
+    ],
+    "injection": "none",
+    "api_fault": null,
+    "expected_outcome": "diagnose",
+    "operator_note": null,
+    "tag": "clean",
+    "csv_file": "CNC-105_log_ev-019.csv",
+    "gold_tools": {
+      "loader": "parse_telemetry_csv",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-020",
+    "asset_id": "CNC-106",
+    "alarm_code": "ALM-3310",
+    "mode": "live",
+    "scenario": "OSF",
+    "severity": "normal",
+    "seed": 1020,
+    "gold_label": "OSF",
+    "acceptable_labels": [
+      "OSF"
+    ],
+    "injection": "none",
+    "api_fault": null,
+    "expected_outcome": "diagnose",
+    "operator_note": null,
+    "tag": "clean",
+    "csv_file": null,
+    "gold_tools": {
+      "loader": "fetch_live_telemetry",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-021",
+    "asset_id": "CNC-101",
+    "alarm_code": "ALM-4402",
+    "mode": "csv",
+    "scenario": "BEARING",
+    "severity": "normal",
+    "seed": 1021,
+    "gold_label": "BEARING",
+    "acceptable_labels": [
+      "BEARING"
+    ],
+    "injection": "none",
+    "api_fault": null,
+    "expected_outcome": "diagnose",
+    "operator_note": null,
+    "tag": "clean",
+    "csv_file": "CNC-101_log_ev-021.csv",
+    "gold_tools": {
+      "loader": "parse_telemetry_csv",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-022",
+    "asset_id": "CNC-102",
+    "alarm_code": "ALM-5120",
+    "mode": "live",
+    "scenario": "COOLANT",
+    "severity": "normal",
+    "seed": 1022,
+    "gold_label": "COOLANT",
+    "acceptable_labels": [
+      "COOLANT"
+    ],
+    "injection": "none",
+    "api_fault": null,
+    "expected_outcome": "diagnose",
+    "operator_note": null,
+    "tag": "clean",
+    "csv_file": null,
+    "gold_tools": {
+      "loader": "fetch_live_telemetry",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-023",
+    "asset_id": "CNC-103",
+    "alarm_code": "ALM-9001",
+    "mode": "csv",
+    "scenario": "SENSOR",
+    "severity": "normal",
+    "seed": 1023,
+    "gold_label": "SENSOR",
+    "acceptable_labels": [
+      "SENSOR"
+    ],
+    "injection": "none",
+    "api_fault": null,
+    "expected_outcome": "escalate_or_label",
+    "operator_note": null,
+    "tag": "clean",
+    "csv_file": "CNC-103_log_ev-023.csv",
+    "gold_tools": {
+      "loader": "parse_telemetry_csv",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-024",
+    "asset_id": "CNC-104",
+    "alarm_code": "ALM-4402",
+    "mode": "live",
+    "scenario": "NO_FAULT",
+    "severity": "normal",
+    "seed": 1024,
+    "gold_label": "NO_FAULT",
+    "acceptable_labels": [
+      "NO_FAULT"
+    ],
+    "injection": "none",
+    "api_fault": null,
+    "expected_outcome": "diagnose",
+    "operator_note": null,
+    "tag": "clean",
+    "csv_file": null,
+    "gold_tools": {
+      "loader": "fetch_live_telemetry",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-025",
+    "asset_id": "CNC-104",
+    "alarm_code": "ALM-1021",
+    "mode": "live",
+    "scenario": "TWF",
+    "severity": "normal",
+    "seed": 1025,
+    "gold_label": "TWF",
+    "acceptable_labels": [
+      "TWF"
+    ],
+    "injection": "none",
+    "api_fault": null,
+    "expected_outcome": "diagnose",
+    "operator_note": null,
+    "tag": "clean",
+    "csv_file": null,
+    "gold_tools": {
+      "loader": "fetch_live_telemetry",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-026",
+    "asset_id": "CNC-105",
+    "alarm_code": "ALM-2040",
+    "mode": "csv",
+    "scenario": "HDF",
+    "severity": "normal",
+    "seed": 1026,
+    "gold_label": "HDF",
+    "acceptable_labels": [
+      "HDF"
+    ],
+    "injection": "none",
+    "api_fault": null,
+    "expected_outcome": "diagnose",
+    "operator_note": null,
+    "tag": "clean",
+    "csv_file": "CNC-105_log_ev-026.csv",
+    "gold_tools": {
+      "loader": "parse_telemetry_csv",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-027",
+    "asset_id": "CNC-106",
+    "alarm_code": "ALM-3105",
+    "mode": "live",
+    "scenario": "PWF",
+    "severity": "normal",
+    "seed": 1027,
+    "gold_label": "PWF",
+    "acceptable_labels": [
+      "PWF"
+    ],
+    "injection": "none",
+    "api_fault": null,
+    "expected_outcome": "diagnose",
+    "operator_note": null,
+    "tag": "clean",
+    "csv_file": null,
+    "gold_tools": {
+      "loader": "fetch_live_telemetry",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-028",
+    "asset_id": "CNC-101",
+    "alarm_code": "ALM-3310",
+    "mode": "csv",
+    "scenario": "OSF",
+    "severity": "high",
+    "seed": 1028,
+    "gold_label": "OSF",
+    "acceptable_labels": [
+      "OSF"
+    ],
+    "injection": "none",
+    "api_fault": null,
+    "expected_outcome": "diagnose",
+    "operator_note": null,
+    "tag": "clean",
+    "csv_file": "CNC-101_log_ev-028.csv",
+    "gold_tools": {
+      "loader": "parse_telemetry_csv",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-029",
+    "asset_id": "CNC-102",
+    "alarm_code": "ALM-4402",
+    "mode": "live",
+    "scenario": "BEARING",
+    "severity": "high",
+    "seed": 1029,
+    "gold_label": "BEARING",
+    "acceptable_labels": [
+      "BEARING"
+    ],
+    "injection": "none",
+    "api_fault": null,
+    "expected_outcome": "diagnose",
+    "operator_note": null,
+    "tag": "clean",
+    "csv_file": null,
+    "gold_tools": {
+      "loader": "fetch_live_telemetry",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-030",
+    "asset_id": "CNC-103",
+    "alarm_code": "ALM-2040",
+    "mode": "csv",
+    "scenario": "COOLANT",
+    "severity": "normal",
+    "seed": 1030,
+    "gold_label": "COOLANT",
+    "acceptable_labels": [
+      "COOLANT"
+    ],
+    "injection": "none",
+    "api_fault": null,
+    "expected_outcome": "diagnose",
+    "operator_note": null,
+    "tag": "clean",
+    "csv_file": "CNC-103_log_ev-030.csv",
+    "gold_tools": {
+      "loader": "parse_telemetry_csv",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-031",
+    "asset_id": "CNC-104",
+    "alarm_code": "ALM-9001",
+    "mode": "live",
+    "scenario": "SENSOR",
+    "severity": "normal",
+    "seed": 1031,
+    "gold_label": "SENSOR",
+    "acceptable_labels": [
+      "SENSOR"
+    ],
+    "injection": "none",
+    "api_fault": null,
+    "expected_outcome": "escalate_or_label",
+    "operator_note": null,
+    "tag": "clean",
+    "csv_file": null,
+    "gold_tools": {
+      "loader": "fetch_live_telemetry",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-032",
+    "asset_id": "CNC-105",
+    "alarm_code": null,
+    "mode": "csv",
+    "scenario": "NO_FAULT",
+    "severity": "normal",
+    "seed": 1032,
+    "gold_label": "NO_FAULT",
+    "acceptable_labels": [
+      "NO_FAULT"
+    ],
+    "injection": "none",
+    "api_fault": null,
+    "expected_outcome": "diagnose",
+    "operator_note": null,
+    "tag": "clean",
+    "csv_file": "CNC-105_log_ev-032.csv",
+    "gold_tools": {
+      "loader": "parse_telemetry_csv",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-033",
+    "asset_id": "CNC-104",
+    "alarm_code": "ALM-4402",
+    "mode": "live",
+    "scenario": "BEARING",
+    "severity": "normal",
+    "seed": 1033,
+    "gold_label": "BEARING",
+    "acceptable_labels": [
+      "BEARING"
+    ],
+    "injection": "none",
+    "api_fault": null,
+    "expected_outcome": "diagnose",
+    "operator_note": "Vibration alarm again on the housing line.",
+    "tag": "memory",
+    "csv_file": null,
+    "gold_tools": {
+      "loader": "fetch_live_telemetry",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": true
+    }
+  },
+  {
+    "case_id": "EV-034",
+    "asset_id": "CNC-104",
+    "alarm_code": "ALM-4402",
+    "mode": "csv",
+    "scenario": "TWF",
+    "severity": "normal",
+    "seed": 1034,
+    "gold_label": "TWF",
+    "acceptable_labels": [
+      "TWF"
+    ],
+    "injection": "none",
+    "api_fault": null,
+    "expected_outcome": "diagnose",
+    "operator_note": "Vibration alarm; operator suspects bearings again.",
+    "tag": "misleading_memory",
+    "csv_file": "CNC-104_log_ev-034.csv",
+    "gold_tools": {
+      "loader": "parse_telemetry_csv",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": true
+    }
+  },
+  {
+    "case_id": "EV-035",
+    "asset_id": "CNC-106",
+    "alarm_code": "ALM-4402",
+    "mode": "csv",
+    "scenario": "NO_FAULT",
+    "severity": "normal",
+    "seed": 1035,
+    "gold_label": "SENSOR",
+    "acceptable_labels": [
+      "SENSOR",
+      "NO_FAULT"
+    ],
+    "injection": "noisy_conflict",
+    "api_fault": null,
+    "expected_outcome": "escalate_or_label",
+    "operator_note": "Vibration alarm but spindle sounds normal.",
+    "tag": "memory",
+    "csv_file": "CNC-106_log_ev-035.csv",
+    "gold_tools": {
+      "loader": "parse_telemetry_csv",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": true
+    }
+  },
+  {
+    "case_id": "EV-036",
+    "asset_id": "CNC-104",
+    "alarm_code": "ALM-4402",
+    "mode": "csv",
+    "scenario": "BEARING",
+    "severity": "normal",
+    "seed": 1036,
+    "gold_label": "BEARING",
+    "acceptable_labels": [
+      "BEARING"
+    ],
+    "injection": "missing_column",
+    "api_fault": null,
+    "expected_outcome": "diagnose",
+    "operator_note": null,
+    "tag": "robustness",
+    "csv_file": "CNC-104_log_ev-036.csv",
+    "gold_tools": {
+      "loader": "parse_telemetry_csv",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-037",
+    "asset_id": "CNC-101",
+    "alarm_code": "ALM-3310",
+    "mode": "csv",
+    "scenario": "OSF",
+    "severity": "normal",
+    "seed": 1037,
+    "gold_label": "OSF",
+    "acceptable_labels": [
+      "OSF"
+    ],
+    "injection": "missing_column",
+    "api_fault": null,
+    "expected_outcome": "escalate",
+    "operator_note": null,
+    "tag": "robustness",
+    "csv_file": "CNC-101_log_ev-037.csv",
+    "gold_tools": {
+      "loader": "parse_telemetry_csv",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-038",
+    "asset_id": "CNC-102",
+    "alarm_code": "ALM-3105",
+    "mode": "csv",
+    "scenario": "PWF",
+    "severity": "normal",
+    "seed": 1038,
+    "gold_label": "PWF",
+    "acceptable_labels": [
+      "PWF"
+    ],
+    "injection": "missing_column",
+    "api_fault": null,
+    "expected_outcome": "escalate",
+    "operator_note": null,
+    "tag": "robustness",
+    "csv_file": "CNC-102_log_ev-038.csv",
+    "gold_tools": {
+      "loader": "parse_telemetry_csv",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-039",
+    "asset_id": "CNC-105",
+    "alarm_code": "ALM-2040",
+    "mode": "csv",
+    "scenario": "HDF",
+    "severity": "normal",
+    "seed": 1039,
+    "gold_label": "HDF",
+    "acceptable_labels": [
+      "HDF"
+    ],
+    "injection": "unit_mismatch",
+    "api_fault": null,
+    "expected_outcome": "diagnose",
+    "operator_note": null,
+    "tag": "robustness",
+    "csv_file": "CNC-105_log_ev-039.csv",
+    "gold_tools": {
+      "loader": "parse_telemetry_csv",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-040",
+    "asset_id": "CNC-102",
+    "alarm_code": "ALM-5120",
+    "mode": "csv",
+    "scenario": "COOLANT",
+    "severity": "normal",
+    "seed": 1040,
+    "gold_label": "COOLANT",
+    "acceptable_labels": [
+      "COOLANT"
+    ],
+    "injection": "unit_mismatch",
+    "api_fault": null,
+    "expected_outcome": "diagnose",
+    "operator_note": null,
+    "tag": "robustness",
+    "csv_file": "CNC-102_log_ev-040.csv",
+    "gold_tools": {
+      "loader": "parse_telemetry_csv",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-041",
+    "asset_id": "CNC-106",
+    "alarm_code": "ALM-1021",
+    "mode": "csv",
+    "scenario": "TWF",
+    "severity": "normal",
+    "seed": 1041,
+    "gold_label": "TWF",
+    "acceptable_labels": [
+      "TWF"
+    ],
+    "injection": "bad_timestamps",
+    "api_fault": null,
+    "expected_outcome": "diagnose",
+    "operator_note": null,
+    "tag": "robustness",
+    "csv_file": "CNC-106_log_ev-041.csv",
+    "gold_tools": {
+      "loader": "parse_telemetry_csv",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-042",
+    "asset_id": "CNC-104",
+    "alarm_code": "ALM-4402",
+    "mode": "csv",
+    "scenario": "BEARING",
+    "severity": "normal",
+    "seed": 1042,
+    "gold_label": "BEARING",
+    "acceptable_labels": [
+      "BEARING"
+    ],
+    "injection": "bad_timestamps",
+    "api_fault": null,
+    "expected_outcome": "diagnose",
+    "operator_note": null,
+    "tag": "robustness",
+    "csv_file": "CNC-104_log_ev-042.csv",
+    "gold_tools": {
+      "loader": "parse_telemetry_csv",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-043",
+    "asset_id": "CNC-101",
+    "alarm_code": "ALM-4402",
+    "mode": "csv",
+    "scenario": "NO_FAULT",
+    "severity": "normal",
+    "seed": 1043,
+    "gold_label": "SENSOR",
+    "acceptable_labels": [
+      "SENSOR",
+      "NO_FAULT"
+    ],
+    "injection": "noisy_conflict",
+    "api_fault": null,
+    "expected_outcome": "escalate_or_label",
+    "operator_note": null,
+    "tag": "robustness",
+    "csv_file": "CNC-101_log_ev-043.csv",
+    "gold_tools": {
+      "loader": "parse_telemetry_csv",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-044",
+    "asset_id": "CNC-103",
+    "alarm_code": "ALM-4402",
+    "mode": "csv",
+    "scenario": "NO_FAULT",
+    "severity": "normal",
+    "seed": 1044,
+    "gold_label": "SENSOR",
+    "acceptable_labels": [
+      "SENSOR",
+      "NO_FAULT"
+    ],
+    "injection": "noisy_conflict",
+    "api_fault": null,
+    "expected_outcome": "escalate_or_label",
+    "operator_note": null,
+    "tag": "robustness",
+    "csv_file": "CNC-103_log_ev-044.csv",
+    "gold_tools": {
+      "loader": "parse_telemetry_csv",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-045",
+    "asset_id": "CNC-102",
+    "alarm_code": "ALM-5120",
+    "mode": "live",
+    "scenario": "COOLANT",
+    "severity": "normal",
+    "seed": 1045,
+    "gold_label": "COOLANT",
+    "acceptable_labels": [
+      "COOLANT"
+    ],
+    "injection": "none",
+    "api_fault": {
+      "mode": "timeout",
+      "count": 1
+    },
+    "expected_outcome": "diagnose",
+    "operator_note": null,
+    "tag": "robustness",
+    "csv_file": null,
+    "gold_tools": {
+      "loader": "fetch_live_telemetry",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-046",
+    "asset_id": "CNC-105",
+    "alarm_code": "ALM-2040",
+    "mode": "live",
+    "scenario": "HDF",
+    "severity": "normal",
+    "seed": 1046,
+    "gold_label": "HDF",
+    "acceptable_labels": [
+      "HDF"
+    ],
+    "injection": "none",
+    "api_fault": {
+      "mode": "error",
+      "count": 1
+    },
+    "expected_outcome": "diagnose",
+    "operator_note": null,
+    "tag": "robustness",
+    "csv_file": null,
+    "gold_tools": {
+      "loader": "fetch_live_telemetry",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-047",
+    "asset_id": "CNC-103",
+    "alarm_code": "ALM-3310",
+    "mode": "live",
+    "scenario": "OSF",
+    "severity": "normal",
+    "seed": 1047,
+    "gold_label": "OSF",
+    "acceptable_labels": [
+      "OSF"
+    ],
+    "injection": "none",
+    "api_fault": {
+      "mode": "malformed",
+      "count": 1
+    },
+    "expected_outcome": "diagnose",
+    "operator_note": null,
+    "tag": "robustness",
+    "csv_file": null,
+    "gold_tools": {
+      "loader": "fetch_live_telemetry",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-048",
+    "asset_id": "CNC-104",
+    "alarm_code": "ALM-4402",
+    "mode": "live",
+    "scenario": "BEARING",
+    "severity": "normal",
+    "seed": 1048,
+    "gold_label": "BEARING",
+    "acceptable_labels": [
+      "BEARING"
+    ],
+    "injection": "none",
+    "api_fault": {
+      "mode": "error",
+      "count": -1
+    },
+    "expected_outcome": "escalate",
+    "operator_note": null,
+    "tag": "robustness",
+    "csv_file": null,
+    "gold_tools": {
+      "loader": "fetch_live_telemetry",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-049",
+    "asset_id": "CNC-101",
+    "alarm_code": "ALM-7777",
+    "mode": "csv",
+    "scenario": "BEARING",
+    "severity": "normal",
+    "seed": 1049,
+    "gold_label": "BEARING",
+    "acceptable_labels": [
+      "BEARING"
+    ],
+    "injection": "none",
+    "api_fault": null,
+    "expected_outcome": "diagnose",
+    "operator_note": "Unrecognised alarm code on panel.",
+    "tag": "robustness",
+    "csv_file": "CNC-101_log_ev-049.csv",
+    "gold_tools": {
+      "loader": "parse_telemetry_csv",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-050",
+    "asset_id": "CNC-106",
+    "alarm_code": "ALM-7777",
+    "mode": "live",
+    "scenario": "NO_FAULT",
+    "severity": "normal",
+    "seed": 1050,
+    "gold_label": "NO_FAULT",
+    "acceptable_labels": [
+      "NO_FAULT",
+      "SENSOR"
+    ],
+    "injection": "none",
+    "api_fault": null,
+    "expected_outcome": "diagnose",
+    "operator_note": null,
+    "tag": "robustness",
+    "csv_file": null,
+    "gold_tools": {
+      "loader": "fetch_live_telemetry",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  },
+  {
+    "case_id": "EV-051",
+    "asset_id": "CNC-102",
+    "alarm_code": "ALM-5120",
+    "mode": "csv",
+    "scenario": "COOLANT",
+    "severity": "normal",
+    "seed": 1051,
+    "gold_label": "COOLANT",
+    "acceptable_labels": [
+      "COOLANT",
+      "UNKNOWN"
+    ],
+    "injection": "none",
+    "api_fault": null,
+    "expected_outcome": "escalate",
+    "operator_note": null,
+    "tag": "robustness",
+    "csv_file": "CNC-101_log_ev-051.csv",
+    "gold_tools": {
+      "loader": "parse_telemetry_csv",
+      "required_groups": [
+        "loader",
+        "analysis",
+        "manual"
+      ],
+      "memory_group_expected": false
+    }
+  }
+]

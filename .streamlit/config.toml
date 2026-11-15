@@ -1,0 +1,50 @@
+# "Control room" theme - deep navy surfaces, cyan accent, amber/red reserved for alarms.
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "dark"
+primaryColor = "#22D3EE"
+backgroundColor = "#0A0F1E"
+secondaryBackgroundColor = "#111A2E"
+codeBackgroundColor = "#0F1729"
+textColor = "#E6EAF2"
+linkColor = "#67E8F9"
+borderColor = "#1E2A45"
+codeTextColor = "#A5F3FC"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "10px"
+buttonRadius = "8px"
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "'Space Grotesk':https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 14
+codeFontSize = "12.5px"
+headingFontSizes = ["30px", "22px", "18px", "15px", "14px", "12px"]
+headingFontWeights = [700, 600, 600, 600, 500, 500]
+metricValueFontSize = "26px"
+metricValueFontWeight = 600
+linkUnderline = false
+paddingTop = "1.25rem"
+
+greenColor = "#34D399"
+redColor = "#F87171"
+yellowColor = "#FBBF24"
+orangeColor = "#FB923C"
+blueColor = "#38BDF8"
+violetColor = "#A78BFA"
+grayColor = "#94A3B8"
+
+chartCategoricalColors = ["#22D3EE", "#FBBF24", "#A78BFA", "#34D399", "#F87171", "#38BDF8", "#FB923C", "#94A3B8"]
+chartSequentialColors = ["#082F49", "#0C4A6E", "#075985", "#0369A1", "#0284C7", "#0EA5E9", "#22D3EE", "#67E8F9", "#A5F3FC", "#ECFEFF"]
+
+dataframeBorderColor = "#1E2A45"
+dataframeHeaderBackgroundColor = "#111A2E"
+dataframeHeaderTextColor = "#CBD5E1"
+
+[theme.sidebar]
+backgroundColor = "#080C18"
+secondaryBackgroundColor = "#111A2E"
+textColor = "#E6EAF2"
+borderColor = "#1E2A45"
