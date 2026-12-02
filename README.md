@@ -5,7 +5,8 @@ Topic 7 · Product-oriented AI agent system. This is a LangChain **ReAct agent**
 ## Quick start (Windows)
 
 ```bat
-cd maintenance_agent
+git clone https://github.com/Nami-181/autonomous-maintenance-agent.git
+cd autonomous-maintenance-agent
 run.bat
 ```
 
